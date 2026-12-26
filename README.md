@@ -19,13 +19,6 @@
 
 I am a Computer Science undergraduate focused on **Python development, backend engineering and machine learning**. I build end-to-end applications that combine APIs, data pipelines, intelligent retrieval and practical user workflows. I enjoy solving engineering problems, strengthening my computer science fundamentals and turning research ideas into usable software.
 
-- **Primary programming language:** Python
-- **Professional experience:** Machine Learning & AI Virtual Intern at CloudCredits Technologies
-- **Technical interests:** Backend systems, applied machine learning and AI-assisted research tools
-- **Currently learning:** Deep Learning, Large Language Models (LLMs) and Generative AI
-
----
-
 ## Featured projects
 
 <table>
