@@ -133,29 +133,6 @@ I am actively building my foundations in **Deep Learning, LLMs and Generative AI
 I approach these as ongoing learning areas and strengthen them through implementation and experimentation.
 
 ---
-
-## Experience
-
-**Machine Learning & AI Virtual Intern** · CloudCredits Technologies  
-*May 2026 – August 2026*
-
-- Applied data preprocessing, model-building and evaluation techniques to real-world datasets.
-- Developed predictive analytics solutions using supervised learning algorithms.
-
----
-
-## Achievements
-
-- **Finalist** — Code Forge Hackathon, BMSCE
-- **Runner-up** — Algothon Coding Hackathon
-- **Selected, Round 1** — BigCode Competition
-- **Shortlisted, Final Round (Round 3)** — HackVega 2.0
-- **Advanced to Round 2** — Adobe University Hackathon 2026
-- **400+ problems solved** on LeetCode with a **200+ day coding streak**
-- **Generative AI Workshop** — IISc Bengaluru
-
----
-
 ## GitHub activity
 
 <div align="center">
